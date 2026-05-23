@@ -128,3 +128,15 @@ async def soat_handler(message:Message):
 
     else:
         await message.answer("Shahar topilmadi !")
+
+import random
+
+
+@router.message(Command("random"))
+async def random_handler(message: Message):
+
+    son = random.randint(1, 100)
+
+    await message.answer(
+        f"🎲 Son: {son}"
+    )
